@@ -1,0 +1,6 @@
+{
+  "name": "Riflix",
+  "description": "Application de streaming fluide avec navigation intégrée et cache optimisé.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
