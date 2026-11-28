@@ -568,7 +568,7 @@ class MainActivity : Activity() {
       .toInt()
 
   companion object {
-    private const val ENTRY_ENDPOINT = "https://riflixstream.vercel.app/"
+    private const val ENTRY_ENDPOINT = "https://cloudstream-fr.ai.studio"
     private const val REQUEST_FILE_CHOOSER = 1001
 
     private const val COLOR_SURFACE_DARK = 0xFF0B0D14.toInt()
