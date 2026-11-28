@@ -39,8 +39,8 @@ class NetworkConnectivityMonitor(
     }
 
   fun isCurrentlyOnline(): Boolean {
-    val activeNetwork = connectivityManager.activeNetwork ?: return false
-    val capabilities = connectivityManager.getNetworkCapabilities(activeNetwork) ?: return false
+    val activeNetwork = connectivityManager.activeNetwork ?: return true
+    val capabilities = connectivityManager.getNetworkCapabilities(activeNetwork) ?: return true
     return capabilities.hasCapability(NetworkCapabilities.NET_CAPABILITY_INTERNET)
   }
 

@@ -48,10 +48,10 @@ object OptimizedWebViewFactory {
         textZoom = 100
         mixedContentMode = WebSettings.MIXED_CONTENT_COMPATIBILITY_MODE
         allowFileAccess = false
-        allowContentAccess = false
+        allowContentAccess = true
         offscreenPreRaster = true
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
-          safeBrowsingEnabled = true
+          safeBrowsingEnabled = false
         }
       }
 

@@ -6,4 +6,7 @@
     <string name="cd_retry">Réessayer le chargement</string>
     <string name="cd_offline_icon">Icône de connexion indisponible</string>
     <string name="loading_progress_cd">Chargement en cours</string>
+    <string name="app_tagline">Streaming &amp; TV en direct</string>
+    <string name="loading_content">Chargement de Riflix…</string>
+    <string name="cd_app_logo">Logo Riflix</string>
 </resources>
